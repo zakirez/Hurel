@@ -1,0 +1,15 @@
+MENUISERIE HUREL — REFONTE DU SITE
+
+Démarrage : extraire entièrement le ZIP, puis ouvrir index.html.
+Pour publier : transférer tous les fichiers et le dossier assets dans la racine de votre hébergement.
+
+Contenu : 20 fichiers HTML (19 pages et une redirection de l’ancienne adresse d’accueil), CSS et JavaScript locaux.
+Les 13 catégories du portfolio sont conservées, avec filtres et visualisation grand format.
+Le logo, les photographies et le favicon proviennent exclusivement de https://www.escalier-hurel.fr/.
+Les photographies ont été optimisées en WebP à partir des originaux disponibles, avec une largeur/hauteur maximale de 1800 px. Les fichiers JPG récupérés en version miniature sont également fournis. Aucune photo n’a été générée.
+Charte graphique : bordeaux #8A0E13, ivoire et anthracite. Design original.
+
+À faire avant mise en ligne :
+- Confirmer les coordonnées et les mentions légales, l'identité de l'hébergeur ainsi que les droits de publication des images.
+- Relier le formulaire de devis à un service d'envoi ou au serveur. En l'état, il prépare un message à copier et ne prétend pas envoyer de demande. Le site original reste accessible depuis la page de contact.
+- Adapter les éventuels paramètres de redirection sur l’hébergement.
