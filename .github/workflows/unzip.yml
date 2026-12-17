@@ -1,0 +1,23 @@
+name: Decompresser le zip
+on:
+  push:
+    paths:
+      - '.github/workflows/unzip.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extraire et nettoyer
+        run: |
+          unzip -o escalier-hurel-site-complet.zip
+          git rm -q escalier-hurel-site-complet.zip
+          git rm -q .github/workflows/unzip.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Decompresser escalier-hurel-site-complet.zip"
+          git push
